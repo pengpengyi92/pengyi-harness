@@ -1,0 +1,29 @@
+[project]
+name = "pengyi-harness"
+version = "0.1.0"
+description = "A public Agent Harness demo for quant research workflows and evaluation."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "Pengyi Peng", email = "pengpengyi92@gmail.com" }
+]
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0"
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

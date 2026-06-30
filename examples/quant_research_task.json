@@ -1,0 +1,22 @@
+{
+  "task_id": "toy_momentum_quant_research_001",
+  "question": "Evaluate whether a simple 20-day momentum factor has signal in a synthetic equity universe.",
+  "constraints": [
+    "Use only synthetic data.",
+    "Do not use live market data.",
+    "Do not make trading recommendations.",
+    "Record every workflow step in a trace log.",
+    "Generate a research-style report and a rule-based evaluation."
+  ],
+  "expected_outputs": [
+    "trace.json",
+    "report.md",
+    "evaluation.json",
+    "metrics.json"
+  ],
+  "metadata": {
+    "domain": "quant_research",
+    "harness_type": "deterministic_agent_workflow",
+    "data_policy": "synthetic_only"
+  }
+}
